@@ -1,3 +1,8 @@
+Name: Ogbanu Divine Chimuanya 
+Level: 200
+Matric no: 24/13891
+Department: Computer science 
+
 # Student Task Management System (STMS)
 
 ## Project Overview
